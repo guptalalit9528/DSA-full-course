@@ -11,7 +11,7 @@ public class DeletionOperations {
         for (int i = 0; i <n ;i++){
             System.out.print(arr[i]+" ");
         }
-        for (int i = 1; i < n; i++){
+        for (int i = 1; i < n -1; i++){
             arr[i] = arr[i+1];
             n=n-1;
         }
