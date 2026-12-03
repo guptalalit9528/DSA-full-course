@@ -2,7 +2,7 @@ package dsa_with_java.Array;
 
 import java.util.Arrays;
 
-public class MergingArray {
+public class MergingArrayOperation {
     public static void main(String[] args) {
         int a [] ={10,20,30,40,50};
         int b[] = {60,70,80,90,100};
