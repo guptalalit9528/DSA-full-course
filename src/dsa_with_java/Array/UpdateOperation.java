@@ -1,6 +1,6 @@
 package dsa_with_java.Array;
 
-public class UpdateMethod {
+public class UpdateOperation {
     public static void main(String[] args) {
         int arr[] = {10,20,30,40,50};
 
