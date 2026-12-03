@@ -1,6 +1,6 @@
 package dsa_with_java.Array;
 
-public class InsertionMethod {
+public class InsertionOperation {
     public static void main(String[] args) {
         int arr [] = {10,20,30,40,0};
         for (int i = 3 ;  i > 1; i--){
